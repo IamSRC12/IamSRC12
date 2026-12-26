@@ -4,6 +4,8 @@
 
 **Building practical, local-first apps and everyday tools for desktop, Fire TV, and daily workflows.**
 
+<sub>No bloat, no forced clouds — build the smallest useful tool, test it on real hardware, and ship it.</sub>
+
 </div>
 
 ---
@@ -11,6 +13,13 @@
 ## Featured Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/IamSRC12/omnivault-tv">OmniVault TV</a> · <a href="https://github.com/IamSRC12/omnivault-tv/releases/tag/v1.0.0">v1.0.0 APK</a></h3>
+      <p>Offline-first 10-foot file manager, media player, encrypted vault (<b>AES-256-GCM + Argon2id</b>), PDF/SQLite viewer &amp; LAN transfer suite for <b>Fire TV &amp; Android TV</b>. Built with <b>React 19, TypeScript, Vite 7</b> in a single self-contained bundle wrapped as a native Leanback APK.</p>
+      <a href="https://github.com/IamSRC12/omnivault-tv"><img src="https://raw.githubusercontent.com/IamSRC12/omnivault-tv/main/assets/banner.svg" alt="OmniVault TV banner" width="100%" /></a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/IamSRC12/AetherPlay">AetherPlay</a></h3>
