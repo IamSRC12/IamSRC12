@@ -2,10 +2,7 @@
 
 # Hi, I'm SRC (`@IamSRC12`)
 
-**Building lightweight Windows desktop apps, Fire TV / Android TV utilities, and media automation tools.**
-
-[![Focus](https://img.shields.io/badge/Focus-Desktop_%7C_Fire_TV_%7C_Media-3178C6?style=flat-square)](https://github.com/IamSRC12?tab=repositories)
-[![GitHub](https://img.shields.io/badge/GitHub-@IamSRC12-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/IamSRC12)
+**Building practical, local-first apps and everyday tools for desktop, Fire TV, and daily workflows.**
 
 </div>
 
