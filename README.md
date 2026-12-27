@@ -16,7 +16,7 @@
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/IamSRC12/omnivault-tv">OmniVault TV</a> · <a href="https://github.com/IamSRC12/omnivault-tv/releases/latest">Latest APK (v6)</a></h3>
-      <p>Offline-first 10-foot file manager, media player, encrypted vault (<b>AES-256-GCM + Argon2id</b>), PDF/SQLite viewer, passive FTP server (<code>:2121</code>), multi-account Cloud Drives &amp; LAN transfer suite for <b>Fire TV &amp; Android TV</b>. Built with <b>React 19, TypeScript, Vite 7</b> as a code-split bundle wrapped in a native Leanback APK.</p>
+      <p>Offline-first 10-foot file manager (<b>AnExplorer &amp; X-plore alternative</b>), media player, encrypted vault (<b>AES-256-GCM + Argon2id</b>), PDF/SQLite viewer, passive FTP server (<code>:2121</code>), multi-account Cloud Drives &amp; LAN transfer suite for <b>Fire TV &amp; Android TV</b>. Built with <b>React 19, TypeScript, Vite 7</b> as a code-split bundle wrapped in a native Leanback APK.</p>
       <a href="https://github.com/IamSRC12/omnivault-tv"><img src="https://raw.githubusercontent.com/IamSRC12/omnivault-tv/main/assets/banner.svg" alt="OmniVault TV banner" width="100%" /></a>
     </td>
   </tr>
@@ -28,7 +28,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/IamSRC12/AetherPlay">AetherPlay</a> · <a href="https://github.com/IamSRC12/AetherPlay/releases/latest">v1.1.0</a></h3>
-      <p>Ultra-lightweight native Windows 11 video &amp; audio player built with <b>Tauri v2, Rust, Svelte 5, and libmpv (D3D11VA)</b>.</p>
+      <p>Ultra-lightweight native Windows 11 <b>VLC alternative</b> — video &amp; audio player built with <b>Tauri v2, Rust, Svelte 5, and libmpv (D3D11VA)</b>.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/AetherPlay/main/assets/preview.png" alt="AetherPlay UI preview" width="100%" />
     </td>
   </tr>
@@ -105,6 +105,7 @@
 
 ## Connect
 
+- Homepage: **[iamsrc12.github.io](https://iamsrc12.github.io/)**
 - Browse all repositories: **[github.com/IamSRC12?tab=repositories](https://github.com/IamSRC12?tab=repositories)**
 - Bug reports &amp; feature requests: open an issue on the relevant repository
 - Security disclosures: use **Security → Report a vulnerability** (Private Vulnerability Reporting enabled on all public repos)
