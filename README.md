@@ -22,35 +22,42 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/AetherPlay">AetherPlay</a></h3>
+      <h3><a href="https://github.com/IamSRC12/omnibox">OmniBox</a></h3>
+      <p>100% offline-first desktop toolkit &amp; media downloader (<b>Electron, React 18, TypeScript, FFmpeg, Sharp, pdf-lib, yt-dlp</b>) with off-thread disk analysis and crash-resilient job queue.</p>
+      <img src="https://raw.githubusercontent.com/IamSRC12/omnibox/main/_mockups/OmniBox_UI_Designs/01_Home_Dashboard.png" alt="OmniBox UI preview" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/IamSRC12/AetherPlay">AetherPlay</a> · <a href="https://github.com/IamSRC12/AetherPlay/releases/latest">v1.1.0</a></h3>
       <p>Ultra-lightweight native Windows 11 video &amp; audio player built with <b>Tauri v2, Rust, Svelte 5, and libmpv (D3D11VA)</b>.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/AetherPlay/main/assets/preview.png" alt="AetherPlay UI preview" width="100%" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/GrabTube">GrabTube</a></h3>
+      <h3><a href="https://github.com/IamSRC12/GrabTube">GrabTube</a> · <a href="https://github.com/IamSRC12/GrabTube/releases/latest">v1.0.0</a></h3>
       <p>Fast multi-platform video &amp; audio downloader with a <b>FastAPI + yt-dlp</b> backend, <b>React 18 + TypeScript</b> UI, and Docker support.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/GrabTube/main/assets/preview.png" alt="GrabTube UI preview" width="100%" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/IamSRC12/FireTV-CleanHome">FireTV-CleanHome</a></h3>
       <p>Customized Fire TV / Android TV launcher with quick Wi-Fi, Bluetooth, volume &amp; settings popups. <i>Modified version of <a href="https://github.com/Gathin23/cleanyourtv">Gathin23/cleanyourtv</a> (MIT).</i></p>
       <img src="https://raw.githubusercontent.com/IamSRC12/FireTV-CleanHome/main/assets/preview-home.png" alt="FireTV-CleanHome home screen preview" width="100%" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/IamSRC12/FireTV-PDF-Viewer">FireTV-PDF-Viewer</a></h3>
       <p>Native Kotlin PDF viewer tuned for <b>Fire TV Stick Lite</b> hardware using platform <code>PdfRenderer</code>, background prefetch &amp; last-page restore.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/FireTV-PDF-Viewer/main/assets/preview.png" alt="FireTV-PDF-Viewer preview on Fire TV" width="100%" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/IamSRC12/Quick-Convert-Pro">Quick-Convert-Pro</a></h3>
       <p>Batch converter for video, audio, image, and data formats powered by <b>Electron, Node.js, and FFmpeg</b>.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/Quick-Convert-Pro/main/assets/preview.png" alt="Quick-Convert-Pro UI preview" width="100%" />
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/IamSRC12/Background-File-Organizer">Background-File-Organizer</a></h3>
       <p>Silent desktop watcher (Sortify) that automatically categorizes and organizes files with hardened Electron IPC &amp; undo support.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/Background-File-Organizer/main/assets/preview.png" alt="Background-File-Organizer UI preview" width="100%" />
@@ -62,9 +69,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| **[Gemini-Multi-Queue](https://github.com/IamSRC12/Gemini-Multi-Queue)** | Chrome/Chromium MV3 extension to run independent CSV &amp; prompt queues in Gemini tabs | JavaScript · Manifest V3 |
-| **[AndroidTvLauncher](https://github.com/IamSRC12/AndroidTvLauncher)** | Original lightweight Android TV launcher *(partial recovered Kotlin source)* | Kotlin · Compose TV |
-| **[SplitSync-Studio](https://github.com/IamSRC12/SplitSync-Studio)** | Audio/lyric timing &amp; WebCodecs export studio *(WIP snapshot)* | Next.js · TypeScript |
+| **[Gemini-Multi-Queue](https://github.com/IamSRC12/Gemini-Multi-Queue)** · [v1.0.0](https://github.com/IamSRC12/Gemini-Multi-Queue/releases/latest) | Chrome/Chromium MV3 extension to run independent CSV &amp; prompt queues in Gemini tabs | JavaScript · Manifest V3 |
 
 ---
 
