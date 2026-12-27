@@ -2,7 +2,7 @@
 
 # Hi, I'm SRC (`@IamSRC12`)
 
-**Building practical, local-first apps and everyday tools for desktop, Fire TV, and daily workflows.**
+**Building practical, local-first apps and everyday tools for desktop, TV, Android  and daily workflows.**
 
 <sub>No bloat, no forced clouds — build the smallest useful tool, test it on real hardware, and ship it.</sub>
 
