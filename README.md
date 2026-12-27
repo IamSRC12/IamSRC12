@@ -22,7 +22,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/omnibox">OmniBox</a></h3>
+      <h3><a href="https://github.com/IamSRC12/omnibox">OmniBox</a> · <a href="https://github.com/IamSRC12/omnibox/releases/latest">v1.4.0</a></h3>
       <p>100% offline-first desktop toolkit &amp; media downloader (<b>Electron, React 18, TypeScript, FFmpeg, Sharp, pdf-lib, yt-dlp</b>) with off-thread disk analysis and crash-resilient job queue.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/omnibox/main/_mockups/OmniBox_UI_Designs/01_Home_Dashboard.png" alt="OmniBox UI preview" width="100%" />
     </td>
@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/GrabTube">GrabTube</a> · <a href="https://github.com/IamSRC12/GrabTube/releases/latest">v1.0.0</a></h3>
+      <h3><a href="https://github.com/IamSRC12/GrabTube">GrabTube</a> · <a href="https://github.com/IamSRC12/GrabTube/releases/latest">v1.0.1</a></h3>
       <p>Fast multi-platform video &amp; audio downloader with a <b>FastAPI + yt-dlp</b> backend, <b>React 18 + TypeScript</b> UI, and Docker support.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/GrabTube/main/assets/preview.png" alt="GrabTube UI preview" width="100%" />
     </td>
