@@ -15,9 +15,21 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/IamSRC12/omnivault-tv">OmniVault TV</a> · <a href="https://github.com/IamSRC12/omnivault-tv/releases/latest">Latest APK (v6)</a></h3>
-      <p>Offline-first 10-foot file manager (<b>AnExplorer &amp; X-plore alternative</b>), media player, encrypted vault (<b>AES-256-GCM + Argon2id</b>), PDF/SQLite viewer, passive FTP server (<code>:2121</code>), multi-account Cloud Drives &amp; LAN transfer suite for <b>Fire TV &amp; Android TV</b>. Built with <b>React 19, TypeScript, Vite 7</b> as a code-split bundle wrapped in a native Leanback APK.</p>
+      <h3><a href="https://github.com/IamSRC12/omnivault-tv">OmniVault TV</a> · <a href="https://github.com/IamSRC12/omnivault-tv/releases/latest">Latest APK (v7.6)</a></h3>
+      <p>Offline-first 10-foot file manager (<b>AnExplorer &amp; X-plore alternative</b>), media player, encrypted vault (<b>AES-256-GCM + Argon2id</b>), PDF/SQLite viewer, active/passive FTP server (<code>:2121</code>), multi-account Cloud Drives &amp; LAN transfer suite for <b>Fire TV &amp; Android TV</b>. Built with <b>React 19, TypeScript, Vite 7</b> as a code-split bundle wrapped in a native Leanback APK.</p>
       <a href="https://github.com/IamSRC12/omnivault-tv"><img src="https://raw.githubusercontent.com/IamSRC12/omnivault-tv/main/assets/banner.svg" alt="OmniVault TV banner" width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/IamSRC12/railpipe">RailPipe</a> · <a href="https://github.com/IamSRC12/railpipe/releases/latest">v0.1.0</a></h3>
+      <p>Zero-cloud multi-path local file transfer protocol and cross-platform app (<b>Rust, Kotlin Compose, Tauri v2, UniFFI</b>) that bonds <b>Direct Wi-Fi/LAN</b> and <b>USB (ADB)</b> simultaneously with bounded-RAM streaming and BLAKE3 integrity.</p>
+      <img src="https://raw.githubusercontent.com/IamSRC12/railpipe/main/docs/screenshots/windows-desktop-v3.png" alt="RailPipe Windows Desktop UI preview" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/IamSRC12/clipboard-for-windows">Clipboard for Windows</a> · <a href="https://github.com/IamSRC12/clipboard-for-windows/releases/latest">v0.5.1</a></h3>
+      <p>Native Windows 11/10 clipboard manager with translucent Acrylic UI, <b>Rust + Tauri v2 + React + SQLite WAL/FTS5</b>, unlimited draggable pins, auto-filter rules, 5s image preview, and <code>Win+V</code> override.</p>
+      <img src="https://raw.githubusercontent.com/IamSRC12/clipboard-for-windows/main/docs/screenshots/main-window.jpg" alt="Clipboard for Windows UI preview" width="100%" />
     </td>
   </tr>
   <tr>
@@ -34,31 +46,31 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/GrabTube">GrabTube</a> · <a href="https://github.com/IamSRC12/GrabTube/releases/latest">v1.0.1</a></h3>
-      <p>Fast multi-platform video &amp; audio downloader with a <b>FastAPI + yt-dlp</b> backend, <b>React 18 + TypeScript</b> UI, and Docker support.</p>
-      <img src="https://raw.githubusercontent.com/IamSRC12/GrabTube/main/assets/preview.png" alt="GrabTube UI preview" width="100%" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/FireTV-CleanHome">FireTV-CleanHome</a></h3>
-      <p>Customized Fire TV / Android TV launcher with quick Wi-Fi, Bluetooth, volume &amp; settings popups. <i>Modified version of <a href="https://github.com/Gathin23/cleanyourtv">Gathin23/cleanyourtv</a> (MIT).</i></p>
-      <img src="https://raw.githubusercontent.com/IamSRC12/FireTV-CleanHome/main/assets/preview-home.png" alt="FireTV-CleanHome home screen preview" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/FireTV-PDF-Viewer">FireTV-PDF-Viewer</a></h3>
+      <h3><a href="https://github.com/IamSRC12/FireTV-PDF-Viewer">FireTV-PDF-Viewer</a> · <a href="https://github.com/IamSRC12/FireTV-PDF-Viewer/releases/latest">v1.2.0</a></h3>
       <p>Native Kotlin PDF viewer tuned for <b>Fire TV Stick Lite</b> hardware using platform <code>PdfRenderer</code>, background prefetch &amp; last-page restore.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/FireTV-PDF-Viewer/main/assets/preview.png" alt="FireTV-PDF-Viewer preview on Fire TV" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/Quick-Convert-Pro">Quick-Convert-Pro</a></h3>
+      <h3><a href="https://github.com/IamSRC12/GrabTube">GrabTube</a> · <a href="https://github.com/IamSRC12/GrabTube/releases/latest">v1.0.1</a></h3>
+      <p>Fast multi-platform video &amp; audio downloader with a <b>FastAPI + yt-dlp</b> backend, <b>React 18 + TypeScript</b> UI, and Docker support.</p>
+      <img src="https://raw.githubusercontent.com/IamSRC12/GrabTube/main/assets/preview.png" alt="GrabTube UI preview" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/IamSRC12/FireTV-CleanHome">FireTV-CleanHome</a> · <a href="https://github.com/IamSRC12/FireTV-CleanHome/releases/latest">v4.0-mod</a></h3>
+      <p>Customized Fire TV / Android TV launcher with quick Wi-Fi, Bluetooth, volume &amp; settings popups. <i>Modified version of <a href="https://github.com/Gathin23/cleanyourtv">Gathin23/cleanyourtv</a> (MIT).</i></p>
+      <img src="https://raw.githubusercontent.com/IamSRC12/FireTV-CleanHome/main/assets/preview-home.png" alt="FireTV-CleanHome home screen preview" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/IamSRC12/Quick-Convert-Pro">Quick-Convert-Pro</a> · <a href="https://github.com/IamSRC12/Quick-Convert-Pro/releases/latest">v2.0.0</a></h3>
       <p>Batch converter for video, audio, image, and data formats powered by <b>Electron, Node.js, and FFmpeg</b>.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/Quick-Convert-Pro/main/assets/preview.png" alt="Quick-Convert-Pro UI preview" width="100%" />
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/IamSRC12/Background-File-Organizer">Background-File-Organizer</a></h3>
+      <h3><a href="https://github.com/IamSRC12/Background-File-Organizer">Background-File-Organizer</a> · <a href="https://github.com/IamSRC12/Background-File-Organizer/releases/latest">v1.0.0</a></h3>
       <p>Silent desktop watcher (Sortify) that automatically categorizes and organizes files with hardened Electron IPC &amp; undo support.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/Background-File-Organizer/main/assets/preview.png" alt="Background-File-Organizer UI preview" width="100%" />
     </td>
