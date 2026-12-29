@@ -22,12 +22,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/railpipe">RailPipe</a> · <a href="https://github.com/IamSRC12/railpipe/releases/latest">v0.1.0</a></h3>
+      <h3><a href="https://github.com/IamSRC12/railpipe">RailPipe</a> · <a href="https://github.com/IamSRC12/railpipe/releases/latest">v0.2.0</a></h3>
       <p>Zero-cloud multi-path local file transfer protocol and cross-platform app (<b>Rust, Kotlin Compose, Tauri v2, UniFFI</b>) that bonds <b>Direct Wi-Fi/LAN</b> and <b>USB (ADB)</b> simultaneously with bounded-RAM streaming and BLAKE3 integrity.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/railpipe/main/docs/screenshots/windows-desktop-v3.png" alt="RailPipe Windows Desktop UI preview" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IamSRC12/clipboard-for-windows">Clipboard for Windows</a> · <a href="https://github.com/IamSRC12/clipboard-for-windows/releases/latest">v0.5.1</a></h3>
+      <h3><a href="https://github.com/IamSRC12/clipboard-for-windows">Clipboard for Windows</a> · <a href="https://github.com/IamSRC12/clipboard-for-windows/releases/latest">v0.5.2</a></h3>
       <p>Native Windows 11/10 clipboard manager with translucent Acrylic UI, <b>Rust + Tauri v2 + React + SQLite WAL/FTS5</b>, unlimited draggable pins, auto-filter rules, 5s image preview, and <code>Win+V</code> override.</p>
       <img src="https://raw.githubusercontent.com/IamSRC12/clipboard-for-windows/main/docs/screenshots/main-window.jpg" alt="Clipboard for Windows UI preview" width="100%" />
     </td>
@@ -36,7 +36,7 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/IamSRC12/omnibox">OmniBox</a> · <a href="https://github.com/IamSRC12/omnibox/releases/latest">v1.4.0</a></h3>
       <p>100% offline-first desktop toolkit &amp; media downloader (<b>Electron, React 18, TypeScript, FFmpeg, Sharp, pdf-lib, yt-dlp</b>) with off-thread disk analysis and crash-resilient job queue.</p>
-      <img src="https://raw.githubusercontent.com/IamSRC12/omnibox/main/_mockups/OmniBox_UI_Designs/01_Home_Dashboard.png" alt="OmniBox UI preview" width="100%" />
+      <img src="https://raw.githubusercontent.com/IamSRC12/omnibox/main/docs/screenshots/01_Home_Dashboard.jpg" alt="OmniBox UI preview" width="100%" />
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/IamSRC12/AetherPlay">AetherPlay</a> · <a href="https://github.com/IamSRC12/AetherPlay/releases/latest">v1.1.0</a></h3>
