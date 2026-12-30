@@ -1,0 +1,14 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.env
+.env.*
+node_modules/
+code.txt
+CODE.TXT
+AGENT.md
