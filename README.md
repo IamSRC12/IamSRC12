@@ -90,19 +90,19 @@
 <!-- AUTO-SYNC:START -->
 | Repo | Latest Version | Total Downloads | CI Status | Last Updated |
 | :--- | :--- | ---: | :--- | :--- |
-| [**OmniVault TV**](https://github.com/IamSRC12/omnivault-tv) | [v7.6](https://github.com/IamSRC12/omnivault-tv/releases/tag/v7.6) | 7 | [🟢 Passing](https://github.com/IamSRC12/omnivault-tv/actions/runs/52832388414) | 2026-12-30 |
-| [**RailPipe**](https://github.com/IamSRC12/railpipe) | [v0.2.0](https://github.com/IamSRC12/railpipe/releases/tag/v0.2.0) | 9 | [🔴 Failing](https://github.com/IamSRC12/railpipe/actions/runs/52724109244) | 2026-12-30 |
-| [**Clipboard for Windows**](https://github.com/IamSRC12/clipboard-for-windows) | [v0.5.2](https://github.com/IamSRC12/clipboard-for-windows/releases/tag/v0.5.2) | 23 | [🟢 Passing](https://github.com/IamSRC12/clipboard-for-windows/actions/runs/52523712134) | 2026-12-29 |
-| [**OmniBox**](https://github.com/IamSRC12/omnibox) | [v1.4.0](https://github.com/IamSRC12/omnibox/releases/tag/v1.4.0) | 2 | [🟢 Passing](https://github.com/IamSRC12/omnibox/actions/runs/52723728720) | 2026-12-30 |
-| [**AetherPlay**](https://github.com/IamSRC12/AetherPlay) | [v1.1.0](https://github.com/IamSRC12/AetherPlay/releases/tag/v1.1.0) | 7 | [🟢 Passing](https://github.com/IamSRC12/AetherPlay/actions/runs/52522956741) | 2026-12-29 |
-| [**FireTV-PDF-Viewer**](https://github.com/IamSRC12/FireTV-PDF-Viewer) | [v1.2.0](https://github.com/IamSRC12/FireTV-PDF-Viewer/releases/tag/v1.2.0) | 3 | [🟢 Passing](https://github.com/IamSRC12/FireTV-PDF-Viewer/actions/runs/52523095350) | 2026-12-29 |
-| [**GrabTube**](https://github.com/IamSRC12/GrabTube) | [v1.0.1](https://github.com/IamSRC12/GrabTube/releases/tag/v1.0.1) | 1 | [🟢 Passing](https://github.com/IamSRC12/GrabTube/actions/runs/52511995304) | 2026-12-29 |
-| [**FireTV-CleanHome**](https://github.com/IamSRC12/FireTV-CleanHome) | [v4.0-mod](https://github.com/IamSRC12/FireTV-CleanHome/releases/tag/v4.0-mod) | 1 | [🟢 Passing](https://github.com/IamSRC12/FireTV-CleanHome/actions/runs/52723431543) | 2026-12-30 |
-| [**Quick-Convert-Pro**](https://github.com/IamSRC12/Quick-Convert-Pro) | [v2.0.0](https://github.com/IamSRC12/Quick-Convert-Pro/releases/tag/v2.0.0) | 3 | [🟢 Passing](https://github.com/IamSRC12/Quick-Convert-Pro/actions/runs/52512288169) | 2026-12-29 |
-| [**Background-File-Organizer**](https://github.com/IamSRC12/Background-File-Organizer) | [v1.0.0](https://github.com/IamSRC12/Background-File-Organizer/releases/tag/v1.0.0) | 2 | [🟢 Passing](https://github.com/IamSRC12/Background-File-Organizer/actions/runs/52515837709) | 2026-12-29 |
-| [**Gemini-Multi-Queue**](https://github.com/IamSRC12/Gemini-Multi-Queue) | [v1.0.0](https://github.com/IamSRC12/Gemini-Multi-Queue/releases/tag/v1.0.0) | 4 | [🟢 Passing](https://github.com/IamSRC12/Gemini-Multi-Queue/actions/runs/52515813158) | 2026-12-29 |
+| [**OmniVault TV**](https://github.com/IamSRC12/omnivault-tv) | [v7.6](https://github.com/IamSRC12/omnivault-tv/releases/tag/v7.6) | 16 | [🟢 Passing](https://github.com/IamSRC12/omnivault-tv/actions/runs/53157657884) | 2027-01-01 |
+| [**RailPipe**](https://github.com/IamSRC12/railpipe) | [v0.2.0](https://github.com/IamSRC12/railpipe/releases/tag/v0.2.0) | 15 | [🟢 Passing](https://github.com/IamSRC12/railpipe/actions/runs/52832525296) | 2026-12-30 |
+| [**Clipboard for Windows**](https://github.com/IamSRC12/clipboard-for-windows) | [v0.5.2](https://github.com/IamSRC12/clipboard-for-windows/releases/tag/v0.5.2) | 26 | [🟢 Passing](https://github.com/IamSRC12/clipboard-for-windows/actions/runs/52523712134) | 2026-12-29 |
+| [**OmniBox**](https://github.com/IamSRC12/omnibox) | [v1.4.0](https://github.com/IamSRC12/omnibox/releases/tag/v1.4.0) | 4 | [🟢 Passing](https://github.com/IamSRC12/omnibox/actions/runs/52723728720) | 2026-12-30 |
+| [**AetherPlay**](https://github.com/IamSRC12/AetherPlay) | [v1.1.0](https://github.com/IamSRC12/AetherPlay/releases/tag/v1.1.0) | 8 | [🟢 Passing](https://github.com/IamSRC12/AetherPlay/actions/runs/53194813490) | 2027-01-01 |
+| [**FireTV-PDF-Viewer**](https://github.com/IamSRC12/FireTV-PDF-Viewer) | [v1.2.0](https://github.com/IamSRC12/FireTV-PDF-Viewer/releases/tag/v1.2.0) | 7 | [🟢 Passing](https://github.com/IamSRC12/FireTV-PDF-Viewer/actions/runs/52523095350) | 2026-12-29 |
+| [**GrabTube**](https://github.com/IamSRC12/GrabTube) | [v1.0.1](https://github.com/IamSRC12/GrabTube/releases/tag/v1.0.1) | 2 | [🟢 Passing](https://github.com/IamSRC12/GrabTube/actions/runs/52511995304) | 2026-12-29 |
+| [**FireTV-CleanHome**](https://github.com/IamSRC12/FireTV-CleanHome) | [v4.0-mod](https://github.com/IamSRC12/FireTV-CleanHome/releases/tag/v4.0-mod) | 5 | [🟢 Passing](https://github.com/IamSRC12/FireTV-CleanHome/actions/runs/52723431543) | 2026-12-30 |
+| [**Quick-Convert-Pro**](https://github.com/IamSRC12/Quick-Convert-Pro) | [v2.0.0](https://github.com/IamSRC12/Quick-Convert-Pro/releases/tag/v2.0.0) | 5 | [🟢 Passing](https://github.com/IamSRC12/Quick-Convert-Pro/actions/runs/52512288169) | 2026-12-29 |
+| [**Background-File-Organizer**](https://github.com/IamSRC12/Background-File-Organizer) | [v1.0.0](https://github.com/IamSRC12/Background-File-Organizer/releases/tag/v1.0.0) | 4 | [🟢 Passing](https://github.com/IamSRC12/Background-File-Organizer/actions/runs/52515837709) | 2026-12-29 |
+| [**Gemini-Multi-Queue**](https://github.com/IamSRC12/Gemini-Multi-Queue) | [v1.0.0](https://github.com/IamSRC12/Gemini-Multi-Queue/releases/tag/v1.0.0) | 5 | [🟢 Passing](https://github.com/IamSRC12/Gemini-Multi-Queue/actions/runs/52515813158) | 2026-12-29 |
 
-<sub>Synced every Saturday at 12:00 UTC (5:30 PM IST) &middot; Last updated 2026-12-30 &middot; Public repositories only</sub>
+<sub>Synced every Saturday at 12:00 UTC (5:30 PM IST) &middot; Last updated 2027-01-02 &middot; Public repositories only</sub>
 <!-- AUTO-SYNC:END -->
 
 ---
